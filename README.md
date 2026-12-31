@@ -68,7 +68,6 @@ Worked on enterprise integration and backend systems for the insurance domain.
 
 ### 📫 Connect With Me
 
-- **Email:** [ruturaj1723@gmail.com](mailto:ruturaj1723@gmail.com)
 - **LinkedIn:** [linkedin.com/in/ruturaj-k](https://www.linkedin.com/in/ruturaj-k)
 - **GitHub:** [github.com/ruturaj31102](https://github.com/ruturaj31102)
 
